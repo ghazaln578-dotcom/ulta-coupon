@@ -279,6 +279,9 @@
         html { scroll-behavior: auto; }
         * { transition: none !important; }
       }
+          .legal-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; }
+      .legal-nav a { color: var(--ink-2); text-decoration: none; font-weight: 600; font-size: .92rem; }
+      .legal-nav a:hover { color: var(--accent); }
     </style>
   </head>
   <body>
@@ -529,6 +532,15 @@
       <div class="wrap">
         <p>Ulta Coupon $3.50 off $10 — last checked 30 November 2026. No live $3.50 off $10 code was found on that date; codes 306213 and 306487 are expired.</p>
         <p>This page covers the $3.50 off $10 coupon only and is checked weekly.</p>
+        <nav class="legal-nav" aria-label="Legal pages">
+          <a href="../about/">About Us</a>
+          <a href="../contact/">Contact Us</a>
+          <a href="../privacy-policy/">Privacy Policy</a>
+          <a href="../terms-and-conditions/">Terms and Conditions</a>
+          <a href="../disclaimer/">Disclaimer</a>
+          <a href="../cookie-policy/">Cookie Policy</a>
+          <a href="../dmca/">DMCA</a>
+        </nav>
       </div>
     </footer>
 
