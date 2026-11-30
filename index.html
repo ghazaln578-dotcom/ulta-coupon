@@ -348,10 +348,6 @@
       <div class="wrap">
         <h1>What are the best Ulta coupons &amp; promo codes today?</h1>
         <p class="lede">Save with today's Ulta coupon and Ulta coupon code offers, checked on <strong>30 November 2026</strong>. Best code right now: <strong>$15 off $75 with code CYBER</strong> — it ends 1 December at 2am CT. Best deal: <strong>Cyber Monday, 400+ deals up to 30% off</strong> online only.</p>
-        <form class="searchbar" id="searchForm" role="search">
-          <input type="search" id="searchInput" placeholder="Search codes and deals — try “Dyson”, “$3.50”, “free shipping”…" aria-label="Search codes and deals" />
-          <button class="btn btn-dark" type="submit">Search</button>
-        </form>
         <div class="stats">
           <span><b>7</b> live codes</span>
           <span><b>12</b> deals listed below</span>
@@ -958,22 +954,6 @@
             chip.setAttribute("aria-pressed", "true");
             applyFilter(chip.getAttribute("data-filter"));
           });
-        });
-
-        /* ---------- Search ---------- */
-        var searchInput = document.getElementById("searchInput");
-        document.getElementById("searchForm").addEventListener("submit", function (ev) {
-          ev.preventDefault();
-          var q = searchInput.value.trim().toLowerCase();
-          var first = null;
-          document.querySelectorAll("#codeGrid .card, #dealGrid .card, .spotlight").forEach(function (el) {
-            var hay = ((el.getAttribute("data-search") || "") + " " + el.textContent).toLowerCase();
-            var hit = !q || hay.indexOf(q) !== -1;
-            if (el.classList.contains("spotlight")) { el.style.display = hit ? "" : "none"; }
-            else { el.style.display = hit ? "" : "none"; }
-            if (hit && !first && !el.classList.contains("spotlight")) first = el;
-          });
-          if (first) first.scrollIntoView({ behavior: "smooth", block: "center" });
         });
 
         /* ---------- Move "Did it work?" votes out of the accordions, onto the cards ---------- */
