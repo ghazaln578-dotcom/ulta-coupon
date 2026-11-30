@@ -289,19 +289,35 @@
       .legal-prose ul { color: var(--ink-2); margin: 0 0 14px; padding-left: 22px; }
       .legal-prose li { margin-bottom: 6px; }
       .updated { color: var(--ink-3); font-size: .92rem; font-weight: 600; }
+
+      /* Brand header + footer */
+      .site-footer { border-top: 1px solid var(--card-border); margin-top: 54px; padding: 36px 0 90px; color: var(--ink-3); font-size: .9rem; background: var(--bg-soft); }
+      .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 28px; }
+      .footer-brand .brand { font-size: 1.3rem; }
+      .footer-brand p { margin: 10px 0 0; max-width: 320px; line-height: 1.55; }
+      .footer-col h3 { font-family: "Archivo", sans-serif; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); margin: 4px 0 12px; }
+      .footer-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+      .footer-col a { color: var(--ink-2); text-decoration: none; font-weight: 600; }
+      .footer-col a:hover { color: var(--accent); }
+      .footer-bottom { border-top: 1px solid var(--card-border); margin-top: 30px; padding-top: 18px; display: grid; gap: 8px; }
+      .footer-bottom p { margin: 0; max-width: 820px; line-height: 1.55; }
+      .footer-copy { font-weight: 700; color: var(--ink-2); }
+      @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-brand { grid-column: 1 / -1; } }
     </style>
     <link rel="canonical" href="https://ultacoupons.us/cookie-policy/">
   </head>
   <body>
 
-    <header class="topbar">
+        <header class="topbar">
       <div class="wrap topbar-in">
         <a class="brand" href="../">ULTA <span>COUPONS</span></a>
         <span class="checked-pill">Updated 30 Nov 2026</span>
-        <nav class="topnav" aria-label="Page sections">
-          <a href="../">Today's Ulta Coupons</a>
+        <nav class="topnav" aria-label="Main pages">
+          <a href="../">Today's Coupons</a>
           <a href="../ulta-3-50-off-10-coupon/" class="hide-m">$3.50 off $10</a>
           <a href="../ulta-student-discount/" class="hide-m">Student Discount</a>
+          <a href="../about/">About Us</a>
+          <a href="../contact/">Contact Us</a>
         </nav>
       </div>
     </header>
@@ -338,18 +354,43 @@
       </section>
     </main>
 
-    <footer>
+        <footer class="site-footer">
       <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="../">ULTA <span>COUPONS</span></a>
+            <p>An independent Ulta coupon guide. Codes and deals checked against ulta.com and clearly labelled sources, with expired codes moved out.</p>
+          </div>
+          <div class="footer-col">
+            <h3>Coupons</h3>
+            <ul>
+              <li><a href="../">Today's Ulta Coupons</a></li>
+              <li><a href="../ulta-3-50-off-10-coupon/">Ulta Coupon $3.50 off $10</a></li>
+              <li><a href="../ulta-student-discount/">Ulta Student Discount</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="../about/">About Us</a></li>
+              <li><a href="../contact/">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="../privacy-policy/">Privacy Policy</a></li>
+              <li><a href="../terms-and-conditions/">Terms and Conditions</a></li>
+              <li><a href="../disclaimer/">Disclaimer</a></li>
+              <li><a href="../cookie-policy/">Cookie Policy</a></li>
+              <li><a href="../dmca/">DMCA</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
         <p>Ulta Coupons is an independent coupon guide. Ulta Beauty is a trademark of Ulta Beauty, Inc.; this is not Ulta's website.</p>
-        <nav class="legal-nav" aria-label="Legal pages">
-          <a href="../about/">About Us</a>
-          <a href="../contact/">Contact Us</a>
-          <a href="../privacy-policy/">Privacy Policy</a>
-          <a href="../terms-and-conditions/">Terms and Conditions</a>
-          <a href="../disclaimer/">Disclaimer</a>
-          <a href="../cookie-policy/">Cookie Policy</a>
-          <a href="../dmca/">DMCA</a>
-        </nav>
+          <p class="footer-copy">&copy; 2026 Ulta Coupons &mdash; ultacoupons.us</p>
+        </div>
       </div>
     </footer>
   </body>
