@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Terms and Conditions — Ulta Coupons</title>
+    <meta name="description" content="Terms and Conditions for using Ulta Coupons: what this website provides, limits on code accuracy, and rules for using the site." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --bg-soft: #f6f4f2;
+        --card: #ffffff;
+        --card-border: #e7e1dc;
+        --ink: #17130f;
+        --ink-2: #4c463f;
+        --ink-3: #7d766c;
+        --accent: #cf0050;
+        --accent-ink: #ffffff;
+        --accent-soft: #fdeef4;
+        --gold: #8a5a00;
+        --gold-soft: #fdf3e0;
+        --green: #0d6e3f;
+        --green-soft: #e7f5ec;
+        --red: #b3261e;
+        --red-soft: #fbeae9;
+        --shadow: 0 1px 2px rgba(23,19,15,.05), 0 8px 24px rgba(23,19,15,.06);
+        --radius: 14px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #141110;
+          --bg-soft: #1d1917;
+          --card: #1d1917;
+          --card-border: #38302b;
+          --ink: #f5f0ea;
+          --ink-2: #cfc6bb;
+          --ink-3: #9c9284;
+          --accent: #ff5c93;
+          --accent-ink: #1a0d13;
+          --accent-soft: #331824;
+          --gold: #f0b95a;
+          --gold-soft: #33270f;
+          --green: #5fd598;
+          --green-soft: #123325;
+          --red: #ff9d97;
+          --red-soft: #3a1a17;
+          --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, .display { font-family: "Archivo", "Public Sans", system-ui, sans-serif; }
+      a { color: var(--accent); }
+      button { font: inherit; cursor: pointer; }
+      button, [role="button"], summary, input { min-height: 2.25rem; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 40;
+        background: var(--bg);
+        border-bottom: 1px solid var(--card-border);
+      }
+      .topbar-in { display: flex; align-items: center; gap: 18px; min-height: 60px; }
+      .brand { font-family: "Archivo", sans-serif; font-weight: 900; font-size: 1.15rem; letter-spacing: .02em; color: var(--ink); text-decoration: none; white-space: nowrap; }
+      .brand span { color: var(--accent); }
+      .topnav { display: flex; gap: 4px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+      .topnav::-webkit-scrollbar { display: none; }
+      .topnav a {
+        color: var(--ink-2); text-decoration: none; font-weight: 600; font-size: .92rem;
+        padding: 10px 12px; border-radius: 8px; white-space: nowrap;
+        display: inline-flex; align-items: center; min-height: 2.25rem;
+      }
+      .topnav a:hover { background: var(--bg-soft); color: var(--ink); }
+      .checked-pill {
+        display: inline-flex; align-items: center; gap: 7px; white-space: nowrap;
+        font-size: .82rem; font-weight: 700; color: var(--green);
+        background: var(--green-soft); border-radius: 999px; padding: 7px 12px;
+      }
+      .checked-pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+      @media (max-width: 720px) {
+        .checked-pill { display: none; }
+        .topnav a.hide-m { display: none; }
+        .topbar-in { flex-wrap: wrap; gap: 2px 14px; padding-top: 8px; padding-bottom: 8px; }
+        .topnav { order: 3; width: 100%; margin-left: 0; overflow: visible; }
+        .topnav a { padding: 8px 10px 8px 0; }
+      }
+
+      /* ---------- Hero ---------- */
+      .hero { background: var(--bg-soft); border-bottom: 1px solid var(--card-border); padding: 40px 0 34px; }
+      .hero h1 { font-size: clamp(1.9rem, 4.6vw, 3rem); font-weight: 900; line-height: 1.08; margin: 0 0 12px; letter-spacing: -.01em; }
+      .hero p.lede { font-size: 1.06rem; color: var(--ink-2); max-width: 680px; margin: 0 0 20px; }
+      .hero p.lede strong { color: var(--ink); }
+      .stats { display: flex; flex-wrap: wrap; gap: 10px 26px; font-size: .92rem; color: var(--ink-2); }
+      .stats b { color: var(--ink); font-size: 1.05rem; }
+
+      /* Status spotlight */
+      .spotlight {
+        margin-top: 26px; background: var(--card); border: 2px solid var(--ink);
+        border-radius: var(--radius); box-shadow: var(--shadow);
+        display: grid; grid-template-columns: 150px 1fr auto; overflow: hidden;
+      }
+      .spot-discount {
+        background: var(--ink); color: var(--bg); display: flex; flex-direction: column;
+        align-items: center; justify-content: center; padding: 18px 10px; text-align: center;
+      }
+      .spot-discount .big { font-family: "Archivo", sans-serif; font-weight: 900; font-size: 2rem; line-height: 1; }
+      .spot-discount .small { font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-top: 6px; opacity: .85; }
+      .spot-body { padding: 18px 20px; }
+      .spot-body h2 { margin: 0 0 6px; font-size: 1.25rem; font-weight: 800; line-height: 1.3; }
+      .spot-body p { margin: 0; color: var(--ink-2); font-size: .95rem; }
+      .spot-actions { display: flex; flex-direction: column; gap: 8px; justify-content: center; padding: 18px 20px 18px 0; width: 250px; }
+      .spot-actions .note { font-size: .82rem; color: var(--ink-3); text-align: center; margin: 0; }
+      @media (max-width: 720px) {
+        .spotlight { grid-template-columns: 104px 1fr; }
+        .spot-discount .big { font-size: 1.45rem; }
+        .spot-actions { grid-column: 1 / -1; padding: 0 16px 16px; width: auto; }
+      }
+      .statusbox {
+        display: flex; align-items: center; justify-content: center; text-align: center;
+        border: 1.5px dashed var(--red); border-radius: 10px; background: var(--red-soft);
+        color: var(--red); font-family: "Archivo", sans-serif; font-weight: 900;
+        letter-spacing: .1em; font-size: .95rem; padding: 12px 10px; line-height: 1.35;
+      }
+
+      /* ---------- Buttons & code box ---------- */
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        border-radius: 10px; font-weight: 700; font-size: .98rem; text-decoration: none;
+        padding: 11px 18px; border: 1.5px solid transparent; text-align: center;
+        transition: background .15s ease, transform .1s ease;
+      }
+      .btn:active { transform: scale(.98); }
+      .btn-dark { background: var(--ink); color: var(--bg); }
+      .codebox {
+        display: flex; align-items: stretch; border: 1.5px dashed var(--ink-3);
+        border-radius: 10px; overflow: hidden; background: var(--bg-soft);
+      }
+      .codebox .code {
+        flex: 1; display: flex; align-items: center; justify-content: center;
+        font-family: "Archivo", sans-serif; font-weight: 800; letter-spacing: .14em;
+        font-size: 1.05rem; padding: 10px 8px; color: var(--ink); user-select: all;
+        white-space: nowrap;
+      }
+      .codebox button {
+        border: 0; border-left: 1.5px dashed var(--ink-3); background: var(--accent);
+        color: var(--accent-ink); font-weight: 800; padding: 10px 16px; font-size: .95rem;
+        min-width: 104px;
+      }
+      .codebox button.copied { background: var(--green); color: #fff; }
+      @media (prefers-color-scheme: dark) { .codebox button.copied { color: #0c2016; } }
+      .codebox.expired-code .code { color: var(--ink-3); text-decoration: line-through; }
+      @media (max-width: 720px) { .codebox .code { font-size: .92rem; letter-spacing: .07em; } }
+
+      /* ---------- Sections ---------- */
+      section.block { padding: 44px 0 6px; }
+      .sec-head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 6px; }
+      .sec-head h2 { font-size: clamp(1.45rem, 3vw, 1.9rem); font-weight: 900; margin: 0; letter-spacing: -.01em; }
+      .sec-head .count { font-weight: 700; color: var(--ink-3); font-size: .95rem; }
+      .sec-sub { color: var(--ink-2); max-width: 700px; margin: 0 0 22px; }
+      .sec-sub strong { color: var(--ink); }
+
+      .prose { max-width: 760px; }
+      .prose p { color: var(--ink-2); margin: 0 0 14px; }
+      .prose p strong, .prose li strong { color: var(--ink); }
+
+      /* ---------- Cards ---------- */
+      .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+      @media (max-width: 380px) { .grid { grid-template-columns: 1fr; } }
+      .grid.two { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); max-width: 760px; }
+      .card {
+        background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius);
+        box-shadow: var(--shadow); display: flex; flex-direction: column; overflow: hidden;
+      }
+      .card-top { display: flex; gap: 16px; padding: 20px 20px 0; }
+      .disc {
+        flex: 0 0 86px; height: 86px; border-radius: 12px; background: var(--accent-soft);
+        color: var(--accent); display: flex; flex-direction: column; align-items: center; justify-content: center;
+        text-align: center; padding: 6px;
+      }
+      .disc .d-big { font-family: "Archivo", sans-serif; font-weight: 900; font-size: 1.5rem; line-height: 1.02; }
+      .disc .d-small { font-size: .68rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; margin-top: 3px; }
+      .card-head { min-width: 0; }
+      .card-head h3 { margin: 2px 0 6px; font-size: 1.12rem; font-weight: 800; line-height: 1.3; }
+      .card-body { padding: 10px 20px 0; color: var(--ink-2); font-size: .95rem; }
+      .card-body p { margin: 0 0 10px; }
+      .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+      .badge { font-size: .74rem; font-weight: 700; border-radius: 999px; padding: 4px 9px; background: var(--bg-soft); color: var(--ink-2); border: 1px solid var(--card-border); }
+      .badge.hot { background: var(--red-soft); color: var(--red); border-color: transparent; }
+      .badge.member { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+      .card-meta { padding: 12px 20px 0; color: var(--ink-3); font-size: .86rem; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+      .card-meta b { color: var(--ink-2); font-weight: 600; }
+      .card-actions { padding: 16px 20px 20px; display: flex; flex-direction: column; gap: 9px; margin-top: auto; }
+
+      .card.expired { opacity: .8; box-shadow: none; }
+      .card.expired .disc { background: var(--bg-soft); color: var(--ink-3); }
+      .stamp {
+        display: inline-block; font-family: "Archivo", sans-serif; font-weight: 900; letter-spacing: .1em;
+        font-size: .72rem; color: var(--red); border: 2px solid var(--red); border-radius: 6px;
+        padding: 3px 8px; transform: rotate(-3deg); text-transform: uppercase;
+      }
+
+      /* Basket math + calculator */
+      .math-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 18px; max-width: 760px; margin-bottom: 22px; }
+      .math-card { background: var(--bg-soft); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 20px; text-align: center; }
+      .math-card .m-label { font-size: .78rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 8px; }
+      .math-card .m-eq { font-family: "Archivo", sans-serif; font-weight: 900; font-size: 1.35rem; line-height: 1.25; margin: 0 0 6px; }
+      .math-card .m-eq .pay { color: var(--accent); }
+      .math-card p { margin: 0; color: var(--ink-2); font-size: .92rem; }
+      .chips { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 16px; }
+      .chip {
+        border: 1.5px solid var(--card-border); background: var(--card); color: var(--ink-2);
+        border-radius: 999px; padding: 9px 18px; font-weight: 700; font-size: .92rem;
+      }
+      .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+      .spend-result {
+        background: var(--accent-soft); border: 1.5px solid var(--accent); border-radius: 12px;
+        padding: 16px 18px; max-width: 760px; color: var(--ink); margin-bottom: 22px;
+      }
+      .spend-result p { margin: 0; }
+
+      /* Steps + ticks */
+      .steps { counter-reset: step; list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; max-width: 760px; }
+      .steps li {
+        counter-increment: step; display: flex; gap: 14px; align-items: flex-start;
+        background: var(--card); border: 1px solid var(--card-border); border-radius: 12px; padding: 16px 18px;
+        color: var(--ink-2);
+      }
+      .steps li::before {
+        content: counter(step); flex: 0 0 30px; height: 30px; border-radius: 50%;
+        background: var(--ink); color: var(--bg); font-family: "Archivo", sans-serif; font-weight: 800;
+        display: flex; align-items: center; justify-content: center; font-size: .95rem; margin-top: 1px;
+      }
+      .steps li strong { color: var(--ink); }
+      .ticks { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; max-width: 760px; }
+      .ticks li { display: flex; gap: 12px; color: var(--ink-2); align-items: flex-start; }
+      .ticks li::before { content: "✕"; flex: 0 0 auto; color: var(--red); font-weight: 900; margin-top: 1px; }
+      .ticks li strong { color: var(--ink); }
+      .ticks.checks li::before { content: "✓"; color: var(--green); }
+
+      .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+      .info-card { background: var(--bg-soft); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 20px; }
+      .info-card h3 { margin: 0 0 10px; font-size: 1.05rem; font-weight: 800; }
+      .info-card p { color: var(--ink-2); font-size: .95rem; margin: 0; }
+
+      /* FAQ */
+      .faq { max-width: 820px; }
+      details.acc { border-top: 1px solid var(--card-border); }
+      details.acc summary {
+        list-style: none; cursor: pointer; padding: 13px 20px; font-weight: 700; font-size: .93rem;
+        color: var(--ink); display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      }
+      details.acc summary::-webkit-details-marker { display: none; }
+      details.acc summary .chev { transition: transform .2s ease; color: var(--ink-3); font-size: 1rem; line-height: 1; }
+      details.acc[open ] summary .chev { transform: rotate(180deg); }
+      details.acc .acc-body { padding: 0 20px 18px; color: var(--ink-2); font-size: .93rem; }
+      details.acc .acc-body p { margin: 6px 0; }
+      .faq details.acc { border: 1px solid var(--card-border); border-radius: 12px; margin: 0 0 10px; background: var(--card); }
+      .faq details.acc summary { font-size: 1rem; padding: 16px 20px; }
+
+      footer { border-top: 1px solid var(--card-border); margin-top: 54px; padding: 28px 0 48px; color: var(--ink-3); font-size: .88rem; }
+      footer p { max-width: 760px; margin: 0 0 8px; }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; }
+      }
+    
+      .badge.official { background: #0e7a3d; color: #fff; border-color: transparent; text-transform: uppercase; letter-spacing: .04em; }
+      .legal-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; }
+      .legal-nav a { color: var(--ink-2); text-decoration: none; font-weight: 600; font-size: .92rem; }
+      .legal-nav a:hover { color: var(--accent); }
+      .legal-prose h2 { font-size: 1.35rem; font-weight: 800; margin: 30px 0 8px; }
+      .legal-prose h3 { font-size: 1.08rem; font-weight: 700; margin: 22px 0 6px; }
+      .legal-prose ul { color: var(--ink-2); margin: 0 0 14px; padding-left: 22px; }
+      .legal-prose li { margin-bottom: 6px; }
+      .updated { color: var(--ink-3); font-size: .92rem; font-weight: 600; }
+    </style>
+  </head>
+  <body>
+
+    <header class="topbar">
+      <div class="wrap topbar-in">
+        <a class="brand" href="../">ULTA <span>COUPONS</span></a>
+        <span class="checked-pill">Updated 30 Nov 2026</span>
+        <nav class="topnav" aria-label="Page sections">
+          <a href="../">Today's Ulta Coupons</a>
+          <a href="../ulta-3-50-off-10-coupon/" class="hide-m">$3.50 off $10</a>
+          <a href="../ulta-student-discount/" class="hide-m">Student Discount</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="hero" id="top">
+      <div class="wrap">
+        <h1>Terms and Conditions</h1>
+        <p class="lede">By using this website you agree to these terms. Please read them before you rely on any code listed here.</p>
+        <p class="updated">Last updated: 30 November 2026</p>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <section class="block">
+        <div class="prose legal-prose">
+
+          <h2>About this website</h2>
+          <p>Ulta Coupons is an independent coupon guide. It lists Ulta coupon codes, promo codes, and deals for information only. It is not Ulta Beauty, Inc., is not affiliated with Ulta Beauty, Inc., and does not sell products or process orders. Ulta Beauty is a trademark of Ulta Beauty, Inc.</p>
+          <h2>No guarantee that a code will work</h2>
+          <p>Codes and deals change often, and a code that works for one shopper may not work for another. Codes may be limited to certain products, brands, minimum spends, dates, channels, or accounts, and Ulta allows only one coupon code per order. We check codes and show the checked date on every page, but we cannot guarantee that any code will be accepted at checkout. Always confirm the discount in your total before you pay. If a code does not work, please <a href="../contact/">contact us</a> so it can be checked.</p>
+          <h2>Accuracy of information</h2>
+          <p>We work to keep information accurate and up to date, and community reported codes are labelled as such. Even so, information on this website may contain errors or become out of date between checks. Prices, discounts, and offer terms shown here are summaries. The terms shown on Ulta's own website at checkout are the ones that apply to your order.</p>
+          <h2>Using this website</h2>
+          <ul>
+            <li>Use this website for your own personal, lawful shopping only.</li>
+            <li>Do not copy, republish, or redistribute the content of this website for commercial use without written permission.</li>
+            <li>Do not attempt to harm, overload, or gain unauthorised access to this website or its hosting.</li>
+            <li>Do not use this website to submit false code reports or spam.</li>
+          </ul>
+          <h2>Links to other websites</h2>
+          <p>This website links to Ulta's website and other third-party websites. We are not responsible for the content, terms, or practices of those websites. Your use of those websites is governed by their own terms.</p>
+          <h2>Limitation of liability</h2>
+          <p>This website is provided as is, without warranties of any kind. To the fullest extent allowed by law, we are not liable for any loss or damage arising from your use of this website or from a code or deal that does not work as expected, including a missed saving or a higher price paid.</p>
+          <h2>Changes to these terms</h2>
+          <p>We may update these Terms and Conditions from time to time. The date at the top of this page shows when they were last updated. Continued use of this website after an update means you accept the updated terms.</p>
+
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p>Ulta Coupons is an independent coupon guide. Ulta Beauty is a trademark of Ulta Beauty, Inc.; this is not Ulta's website.</p>
+        <nav class="legal-nav" aria-label="Legal pages">
+          <a href="../about/">About Us</a>
+          <a href="../contact/">Contact Us</a>
+          <a href="../privacy-policy/">Privacy Policy</a>
+          <a href="../terms-and-conditions/">Terms and Conditions</a>
+          <a href="../disclaimer/">Disclaimer</a>
+          <a href="../cookie-policy/">Cookie Policy</a>
+          <a href="../dmca/">DMCA</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
